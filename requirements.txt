@@ -1,0 +1,87 @@
+# langchain
+# python-dotenv
+# ipykernel
+# langchain-community
+# pypdf
+# bs4
+# arxiv
+# pymupdf
+# wikipedia
+# langchain-text-splitters
+# langchain-openai
+# chromadb
+# sentence_transformers
+# langchain_huggingface
+# faiss-cpu
+# langchain_chroma
+# duckdb
+# pandas
+# openai
+# langchain-groq
+# duckduckgo_search==5.3.1b1
+# pymupdf
+# arxiv
+# wikipedia
+# mysql-connector-python
+# SQLAlchemy
+# validators==0.28.1
+# youtube_transcript_api
+# unstructured
+# pytube
+# numexpr
+# huggingface_hub
+# streamlit
+
+# Extra
+
+# pip install -U
+# streamlit
+# langchain-core
+# langchain-community
+# langchain-text-splitters
+# langchain-groq
+# langchain-huggingface
+# faiss-cpu
+# python-dotenv
+
+# ----------------------------
+# Core UI & Environment
+# ----------------------------
+streamlit>=1.32.0
+python-dotenv>=1.0.1
+
+# ----------------------------
+# LangChain Core (Split Packages)
+# ----------------------------
+langchain>=0.2.14
+langchain-core>=0.2.35
+langchain-community>=0.2.12
+langchain-text-splitters>=0.2.2
+
+# ----------------------------
+# Vector Store
+# ----------------------------
+chromadb>=0.5.3
+
+# ----------------------------
+# LLM Providers
+# ----------------------------
+langchain-groq>=0.1.6
+
+# ----------------------------
+# Embeddings
+# ----------------------------
+langchain-huggingface>=0.0.3
+sentence-transformers>=2.6.1
+torch>=2.1.0
+
+# ----------------------------
+# Document Processing
+# ----------------------------
+pypdf>=4.2.0
+
+# ----------------------------
+# Utilities
+# ----------------------------
+tqdm>=4.66.4
+numpy>=1.26.4
